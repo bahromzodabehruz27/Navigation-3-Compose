@@ -24,3 +24,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "Navigation3"
 include(":app")
+include(":core")
+include(":feature")
+include(":core:navigation")
